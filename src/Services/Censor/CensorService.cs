@@ -58,6 +58,7 @@ public class CensorService : ICensorService
         "2026.10.06.0000.0000",
         "2026.10.16.0000.0000",
         "2026.11.03.0000.0000",
+        "2026.11.25.0000.0000",
     ];
 
     private readonly ILogger<CensorService> _log;
